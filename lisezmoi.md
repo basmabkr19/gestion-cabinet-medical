@@ -22,4 +22,5 @@ python cabinet.py
 4. Fichiers Requis :
 Vérifiez que ces fichiers sont bien dans le dossier :
 cabinet.py
+cabinet.db
 db.py
